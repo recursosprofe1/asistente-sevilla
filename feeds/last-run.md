@@ -1,31 +1,10 @@
-# Parte 2026-12-03 06:29 UTC · grupo B · modelo gemini-3.1-flash-lite
+# Parte 2026-12-07 18:37 UTC · grupo C · modelo gemini-3.6-flash
 
-- Estado: **ok** · Planes: **30** (Sevilla 15 · Huelva/Cádiz 10 · Rutas 5) · Pelis: **28** · Series: **8** · Cine-casa: **8** · Comer: **14**
-- Cuotas sin cubrir: ninguna
+- Estado: **partial** · Planes: **30** (Sevilla 13 · Huelva/Cádiz 10 · Rutas 5) · Pelis: **31** · Series: **8** · Cine-casa: **8** · Comer: **14**
+- Cuotas sin cubrir: Sevilla 13/15
 - Fuentes con aviso: recambios: sin recambio validado para Sierra Norte senderos (Rutas)
-- Censo de fuentes: 49 activas · 3 en pruebas
+- Censo de fuentes: 50 activas · 2 en pruebas · promocionadas: Agenda Cultural Cádiz (Fundación Cajasol)
 - Cines con aviso: ninguno
-- Válido hasta: 2026-12-11T07:29:09+01:00
+- Válido hasta: 2026-12-15T19:37:34+01:00
 - Perfil del usuario: semilla del cuestionario
-- Intentos de modelo: gemini-3.6-flash: Gemini gemini-3.6-flash HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually / gemini-3.6-flash: Gemini gemini-3.6-flash HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually / gemini-3.5-flash: Gemini gemini-3.5-flash HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually / gemini-3.6-flash: Gemini gemini-3.6-flash HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually / gemini-3.5-flash: Gemini gemini-3.5-flash HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually / gemini-3.6-flash: Gemini gemini-3.6-flash HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually / gemini-3.5-flash: Gemini gemini-3.5-flash HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually
+- Intentos de modelo: primero OK (gemini-3.6-flash)
